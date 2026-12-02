@@ -27,7 +27,7 @@ jobs:
 
       - name: 运行main.py
         env:
-          CHAOXING_USERNAME: ${{ secrets.CHAOXING_USERNAME }}
-          CHAOXING_PASSWORD: ${{ secrets.CHAOXING_PASSWORD }}
-          CHAOXING_COURSE_LIST: ${{ secrets.CHAOXING_COURSE_LIST }}
+          CHAOXING_USERNAME: ${{ 13030231396 }}
+          CHAOXING_PASSWORD: ${{ aa385758ke }}
+          CHAOXING_COURSE_LIST: ${{ 267436679 }}
         run: python main.py -c config.ini
